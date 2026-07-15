@@ -1,0 +1,446 @@
+.results-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Patient header */
+.patient-header {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border-top: 4px solid #2148b2;
+}
+
+.patient-header h2 {
+  color: #333;
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+}
+
+.patient-score-summary {
+  color: #666;
+  margin: 4px 0;
+  font-size: 1rem;
+}
+
+.patient-gender {
+  color: #999;
+  font-size: 0.85rem;
+  margin: 4px 0 0 0;
+  text-transform: capitalize;
+}
+
+/* Summary cards */
+.results-summary {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  min-width: 160px;
+  text-align: center;
+}
+
+.summary-card h3 {
+  color: #666;
+  font-size: 0.85rem;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.score-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #2148b2 0%, #183a8a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.score-max {
+  color: #999;
+  font-size: 0.8rem;
+  margin: 2px 0 0 0;
+}
+
+.summary-card.total-score {
+  border-top: 4px solid #2148b2;
+}
+
+.summary-card.section-count {
+  border-top: 4px solid #183a8a;
+}
+
+/* Chart container */
+.chart-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.chart-container h2 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+/* Threshold legend */
+.threshold-legend {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+/* Section detail cards */
+.sections-detail {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.sections-detail h2 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 1.3rem;
+}
+
+.sections-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.section-card {
+  border-left: 4px solid;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.section-card h4 {
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.section-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.section-score {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin: 6px 0 0 0;
+}
+
+.section-max {
+  color: #bbb;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* Raw data */
+.raw-data {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* PDF Export */
+.pdf-export {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.pdf-export h2 {
+  color: #333;
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.pdf-thumb-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 24px;
+  background: #f8f9fa;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  color: #333;
+  max-width: 220px;
+}
+
+.pdf-thumb-icon {
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.pdf-thumb-label {
+  font-size: 0.78rem;
+  color: #555;
+  text-align: center;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.pdf-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.pdf-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.pdf-btn-view {
+  background: #2148b2;
+  color: white;
+}
+
+.pdf-btn-view:hover {
+  background: #183a8a;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(33, 72, 178, 0.3);
+}
+
+.pdf-btn-download {
+  background: #f8f9fa;
+  color: #333;
+  border: 2px solid #e0e0e0;
+}
+
+.pdf-btn-download:hover {
+  border-color: #2148b2;
+  color: #2148b2;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.raw-data summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #2148b2;
+  padding: 10px;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.raw-data summary:hover {
+  color: #183a8a;
+}
+
+.raw-data pre {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  max-height: 300px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+  color: #333;
+  margin: 10px 0 0 0;
+}
+
+@media (max-width: 768px) {
+  .sections-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .chart-container {
+    padding: 15px;
+  }
+
+  .score-value {
+    font-size: 2rem;
+  }
+
+  .threshold-legend {
+    gap: 12px;
+  }
+}
+
+/* Patient details card - tiles with rounded boxes and shadows */
+.patient-details-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.patient-details-card h3 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 1.3rem;
+}
+
+/* Grid layout for patient details - 2 columns on desktop, 1 column on mobile */
+.patient-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Tile with rounded box and shadow effect */
+.patient-detail-item {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+  border-left: 4px solid #2148b2;
+}
+
+.patient-detail-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Add subtle shadow effect for depth */
+.patient-detail-item::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  right: -2px;
+  bottom: -2px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  z-index: -1;
+  opacity: 0.5;
+}
+
+/* Full width tiles span the entire grid width */
+.patient-detail-item.full-width {
+  grid-column: 1 / -1;
+  min-height: 120px;
+}
+
+/* Label styling */
+.detail-label {
+  display: block;
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Value styling with better readability */
+.detail-value {
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+/* Special styling for full-width items to ensure content fits */
+.patient-detail-item.full-width .detail-value {
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Custom scrollbar for long content */
+.patient-detail-item.full-width .detail-value::-webkit-scrollbar {
+  width: 4px;
+}
+
+.patient-detail-item.full-width .detail-value::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 2px;
+}
+
+.patient-detail-item.full-width .detail-value::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 2px;
+}
+
+.patient-detail-item.full-width .detail-value::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+@media (max-width: 768px) {
+  .patient-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
